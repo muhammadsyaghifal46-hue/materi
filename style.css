@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800;900&display=swap');
+
+.font-arabic { font-family: 'Amiri', serif; }
+.font-cairo { font-family: 'Cairo', sans-serif; }
+
+/* BACKGROUND COVER (GAMBAR DENGAN ROBOT) */
+.screen-bg-cover {
+    background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.3), rgba(15, 23, 42, 0.6)), url('bg-robot.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* BACKGROUND POLOS (UNTUK MENU & BAB LAINNYA) */
+.screen-bg-plain {
+    background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.4), rgba(15, 23, 42, 0.8)), url('bg-plain.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* EFEK GLOW TEKS UTAMA */
+.title-glow {
+    text-shadow: 0 0 20px rgba(6, 182, 212, 0.8), 0 0 40px rgba(168, 85, 247, 0.6);
+}
+
+/* TOMBOL UTAMA (إِبْدَأْ) */
+.hud-btn-main {
+    background: linear-gradient(135deg, rgba(14, 165, 233, 0.85), rgba(147, 51, 234, 0.85));
+    border: 2px solid #06b6d4;
+    color: #ffffff;
+    box-shadow: 0 0 25px rgba(6, 182, 212, 0.6), inset 0 0 15px rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.hud-btn-main:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px rgba(6, 182, 212, 0.9), inset 0 0 25px rgba(255, 255, 255, 0.5);
+    border-color: #a855f7;
+}
+
+/* TOMBOL MENU/KATEGORI FUTURISTIK */
+.hud-card-btn {
+    background: rgba(15, 23, 42, 0.8);
+    border: 2px solid #06b6d4;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.3), inset 0 0 10px rgba(6, 182, 212, 0.2);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(8px);
+}
+
+.hud-card-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    border-color: #a855f7;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.6), inset 0 0 15px rgba(168, 85, 247, 0.3);
+    background: rgba(30, 41, 59, 0.9);
+}
+
+.hud-btn {
+    background: rgba(14, 165, 233, 0.2);
+    border: 1px solid rgba(6, 182, 212, 0.5);
+    color: white;
+    backdrop-filter: blur(5px);
+}
+
+.hud-btn:hover {
+    background: rgba(14, 165, 233, 0.5);
+    border-color: #06b6d4;
+}

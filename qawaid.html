@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الْقَوَاعِدُ - Qawaid</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="screen-bg-plain text-white min-h-screen flex flex-col font-cairo overflow-x-hidden">
+
+    <!-- Header Navigation Bar -->
+    <!-- GANTI BAGIAN HEADER DI QAWAID.HTML DENGAN INI -->
+<header class="bg-slate-900/80 backdrop-blur-md border-b border-cyan-500/30 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+            <!-- Tombol Kembali: Mengarahkan langsung ke tampilan Kategori Qawaid/Shorof -->
+            <a href="index.html?show=category" class="hud-btn px-3 py-2 rounded-xl text-sm font-bold transition flex items-center gap-1 shadow-lg" title="Kembali ke Kategori">
+                ⬅️ <span class="hidden sm:inline">تَرَاجُعٌ</span>
+            </a>
+            <!-- Tombol Home: Langsung menuju Sampul Utama -->
+            <a href="index.html" class="hud-btn p-2.5 rounded-xl text-lg font-bold transition flex items-center justify-center shadow-lg" title="Ke Sampul Utama">
+                🏠
+            </a>
+            <div class="mr-2">
+                <h1 class="text-xl font-extrabold text-cyan-400 font-arabic">الْقَوَاعِدُ</h1>
+                <p class="text-xs text-slate-400">قَاعَة 87 مُتَقَدِّم ثَانِي</p>
+            </div>
+        </div>
+    </div>
+</header>
+    <!-- Main Content Area -->
+    <main class="flex-grow flex flex-col items-center justify-center p-4">
+        <div class="relative z-10 w-full max-w-md space-y-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-black font-arabic text-cyan-300 mb-6 drop-shadow-md">الْقَوَاعِدُ</h2>
+            
+            <!-- Bab 1: Na'at (Aktif) -->
+            <a href="bab-naat.html" class="w-full hud-card-btn font-arabic text-3xl font-bold py-4 rounded-2xl flex items-center justify-between px-6">
+              <span>النَّعْتُ</span>
+              <span class="text-xs bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full border border-emerald-500/40">مَتَاحٌ</span>
+            </a>
+
+<!-- Bab 2: Hal (Aktif) -->
+<a href="bab-hal.html" class="w-full hud-card-btn font-arabic text-3xl font-bold py-4 rounded-2xl flex items-center justify-between px-6">
+    <span>الْحَالُ</span>
+    <span class="text-xs bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full border border-emerald-500/40">مَتَاحٌ</span>
+</a>
+
+            <!-- Bab 3: Jawab Syarat bil Fa -->
+            <div class="w-full hud-card-btn font-arabic text-3xl font-bold py-4 rounded-2xl opacity-60 cursor-not-allowed flex items-center justify-between px-6">
+                <span>جَوَابُ الشَّرْطِ بِالْفَاءِ</span>
+                <span class="text-xs bg-slate-700 text-slate-300 px-2 py-1 rounded-full">قَرِيبًا</span>
+            </div>
+
+            <!-- Bab 4: Kaada wa Akhwatuha (Aktif) -->
+<a href="bab-kada.html" class="w-full hud-card-btn font-arabic text-3xl font-bold py-4 rounded-2xl flex items-center justify-between px-6">
+    <span>كَادَ وَأَخَوَاتُهَا</span>
+    <span class="text-xs bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full border border-emerald-500/40">مَتَاحٌ</span>
+</a>
+    <script src="script.js"></script>
+</body>
+</html>

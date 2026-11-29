@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>باب الْمَصْدَرِ - Bab Masdar</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Canvas Confetti CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="screen-bg-plain bg-slate-950 text-white min-h-screen flex flex-col font-cairo overflow-x-hidden">
+
+    <!-- Header Navigation Bar di bab-masdar.html -->
+<header class="bg-slate-900/80 backdrop-blur-md border-b border-cyan-500/30 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+            <!-- Tombol Kembali Ke Daftar Bab Shorof -->
+            <a href="shorof.html" class="hud-btn px-3 py-2 rounded-xl text-sm font-bold transition flex items-center gap-1 shadow-lg bg-slate-800 text-cyan-400 border border-cyan-500/30" title="Kembali ke Shorof">
+                ⬅️ <span class="hidden sm:inline">تَرَاجُعٌ</span>
+            </a>
+            <a href="index.html" class="hud-btn p-2.5 rounded-xl text-lg font-bold transition flex items-center justify-center shadow-lg bg-slate-800 border border-cyan-500/30" title="Ke Sampul Utama">
+                🏠
+            </a>
+            <div class="mr-2">
+                <h1 class="text-xl font-extrabold text-cyan-400 font-arabic">مَصَادِرُ الثُّلَاثِيِّ وَالرُّبَاعِيِّ</h1>
+                <p class="text-xs text-slate-400">قَوَاعِدُ صَرْفِيَّةٌ - قَاعَة 87</p>
+            </div>
+        </div>
+
+        <!-- Tab Navigation (Materi vs Game) -->
+        <div class="flex bg-slate-800/80 p-1 rounded-xl border border-cyan-500/30">
+            <button id="btn-tab-materi" onclick="switchTab('materi')" class="px-4 py-2 rounded-lg text-xs md:text-sm font-bold transition bg-cyan-600 text-white shadow-md">
+                📖 Materi
+            </button>
+            <button id="btn-tab-game" onclick="switchTab('game')" class="px-4 py-2 rounded-lg text-xs md:text-sm font-bold transition text-slate-300 hover:text-white">
+                🎮 Game & Roda
+            </button>
+        </div>
+    </div>
+</header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow w-full max-w-7xl mx-auto px-4 py-8 relative z-10">
+        
+        <!-- TAB 1: MATERI MASDAR (SESUAI GAMBAR PAPAN TULIS) -->
+        <div id="tab-materi" class="block space-y-6">
+            
+            <!-- Banner Judul -->
+            <div class="bg-slate-900/90 border border-cyan-500/40 rounded-3xl p-6 md:p-8 shadow-2xl backdrop-blur-md">
+                <div class="flex items-center justify-between">
+                    <span class="bg-cyan-500/20 text-cyan-300 text-xs font-bold px-3 py-1 rounded-full border border-cyan-500/30">قواعد صرفية</span>
+                    <span class="bg-amber-500/20 text-amber-300 text-xs font-bold px-3 py-1 rounded-full border border-amber-500/30">المستوى / متقدم أول</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-black font-arabic text-cyan-400 mt-3 mb-2">مَصَادِرُ الثُّلَاثِيِّ وَالرُّبَاعِيِّ</h2>
+                <p class="text-slate-200 text-lg md:text-xl font-arabic leading-relaxed">
+                    دراسة مصادر الأفعال الثلاثية والرباعية القياسية بحسب دلالتها وأوزانها الصرفية.
+                </p>
+            </div>
+
+            <!-- Grid 2 Kolom: Masdar Tsulatsi & Masdar Ruba'i -->
+            <div class="grid lg:grid-cols-2 gap-8">
+                
+                <!-- KOLOM 1: مصادر الثلاثي -->
+                <div class="bg-slate-900/80 border border-emerald-500/40 rounded-3xl p-6 shadow-xl space-y-4">
+                    <div class="flex items-center justify-between border-b border-emerald-500/30 pb-3">
+                        <h3 class="text-2xl font-bold font-arabic text-emerald-400">١. مصادر الثلاثي</h3>
+                        <span class="bg-emerald-500/20 text-emerald-300 text-xs font-bold px-3 py-1 rounded-full">سماعي / قياسي</span>
+                    </div>
+
+                    <div class="space-y-3 font-arabic">
+                        <!-- Rule 1 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-emerald-400 font-bold block mb-1">• اضطراب وتقلب حركة ➔ وزن (فَعَلَان):</span>
+                            <div class="text-lg text-slate-200">غَلَى ➔ <span class="text-amber-300 font-bold">غَلَيَانًا</span> | طَارَ ➔ <span class="text-amber-300 font-bold">طَيَرَانًا</span></div>
+                        </div>
+
+                        <!-- Rule 2 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-emerald-400 font-bold block mb-1">• لون ➔ وزن (فُعْلَة):</span>
+                            <div class="text-lg text-slate-200">حَمِرَ ➔ <span class="text-amber-300 font-bold">حُمْرَة</span> | زَرِقَ ➔ <span class="text-amber-300 font-bold">زُرْقَة</span></div>
+                        </div>
+
+                        <!-- Rule 3 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-emerald-400 font-bold block mb-1">• مرض أو داء ➔ وزن (فُعَال):</span>
+                            <div class="text-lg text-slate-200">زُكِمَ ➔ <span class="text-amber-300 font-bold">زُكَامًا</span> | صُدِعَ ➔ <span class="text-amber-300 font-bold">صُدَاعًا</span></div>
+                        </div>
+
+                        <!-- Rule 4 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-emerald-400 font-bold block mb-1">• صوت ➔ وزن (فَعِيل) أو (فُعَال):</span>
+                            <div class="text-lg text-slate-200">صَرَخَ ➔ <span class="text-amber-300 font-bold">صَرِيخًا / صُرَاخًا</span></div>
+                        </div>
+
+                        <!-- Rule 5 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-emerald-400 font-bold block mb-1">• سير ➔ وزن (فَعِيل):</span>
+                            <div class="text-lg text-slate-200">رَحَلَ ➔ <span class="text-amber-300 font-bold">رَحِيلًا</span> | دَبَّ ➔ <span class="text-amber-300 font-bold">دَبِيبًا</span></div>
+                        </div>
+
+                        <!-- Rule 6 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-emerald-400 font-bold block mb-1">• صناعة ومهنة ➔ وزن (فِعَالَة):</span>
+                            <div class="text-lg text-slate-200">صَنَعَ ➔ <span class="text-amber-300 font-bold">صِنَاعَة</span> | نَجَرَ ➔ <span class="text-amber-300 font-bold">نِجَارَة</span></div>
+                        </div>
+
+                        <!-- Rule 7 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-emerald-400 font-bold block mb-1">• امتناع أو رفض ➔ وزن (فِعَال):</span>
+                            <div class="text-lg text-slate-200">نَفَرَ ➔ <span class="text-amber-300 font-bold">نِفَارًا</span> | أَبَى ➔ <span class="text-amber-300 font-bold">إِبَاءً</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KOLOM 2: مصادر رباعي -->
+                <div class="bg-slate-900/80 border border-purple-500/40 rounded-3xl p-6 shadow-xl space-y-4">
+                    <div class="flex items-center justify-between border-b border-purple-500/30 pb-3">
+                        <h3 class="text-2xl font-bold font-arabic text-purple-400">٢. مصادر رباعي</h3>
+                        <span class="bg-purple-500/20 text-purple-300 text-xs font-bold px-3 py-1 rounded-full">قياسي</span>
+                    </div>
+
+                    <div class="space-y-3 font-arabic">
+                        <!-- Rule R1 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-purple-400 font-bold block mb-1">• الفعل على وزن (فَعَّلَ) ➔ مصدره (تَفْعِيل):</span>
+                            <div class="text-lg text-slate-200">كَلَّمَ ➔ <span class="text-amber-300 font-bold">تَكْلِيمًا</span> | كَذَّبَ ➔ <span class="text-amber-300 font-bold">تَكْذِيبًا</span></div>
+                        </div>
+
+                        <!-- Rule R2 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-purple-400 font-bold block mb-1">• لام الفعل حرف علة (ياء) ➔ (تَفْعِلَة):</span>
+                            <div class="text-lg text-slate-200">وَلَّى ➔ <span class="text-amber-300 font-bold">تَوْلِيَة</span> | زَكَّى ➔ <span class="text-amber-300 font-bold">تَزْكِيَة</span></div>
+                        </div>
+
+                        <!-- Rule R3 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-purple-400 font-bold block mb-1">• الفعل على وزن (فَاعَلَ) ➔ (مُفَاعَلَة) و (فِعَال):</span>
+                            <div class="text-lg text-slate-200">قَاتَلَ ➔ <span class="text-amber-300 font-bold">مُقَاتَلَة</span> | جَادَلَ ➔ <span class="text-amber-300 font-bold">مُجَادَلَة</span></div>
+                        </div>
+
+                        <!-- Rule R4 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-purple-400 font-bold block mb-1">• الفعل على وزن (أَفْعَلَ) ➔ مصدره (إِفْعَال):</span>
+                            <div class="text-lg text-slate-200">أَخْرَجَ ➔ <span class="text-amber-300 font-bold">إِخْرَاجًا</span> | أَكْرَمَ ➔ <span class="text-amber-300 font-bold">إِكْرَامًا</span></div>
+                        </div>
+
+                        <!-- Rule R5 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-purple-400 font-bold block mb-1">• فاء الكلمة (واو) ➔ قلب الواو إلى (ياء):</span>
+                            <div class="text-lg text-slate-200">أَوْصَلَ ➔ <span class="text-amber-300 font-bold">إِيصَالًا</span> | أَوْجَدَ ➔ <span class="text-amber-300 font-bold">إِيجَادًا</span></div>
+                        </div>
+
+                        <!-- Rule R6 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-purple-400 font-bold block mb-1">• عين الفعل معتلة بالألف ➔ (إِفَالَة):</span>
+                            <div class="text-lg text-slate-200">أَقَامَ ➔ <span class="text-amber-300 font-bold">إِقَامَة</span></div>
+                        </div>
+
+                        <!-- Rule R7 -->
+                        <div class="bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+                            <span class="text-xs text-purple-400 font-bold block mb-1">• لام الفعل حرف علة ➔ قلب حرف العلة همزة (إِفْعَال):</span>
+                            <div class="text-lg text-slate-200">أَوْصَى ➔ <span class="text-amber-300 font-bold">إِيصَاءً</span> | أَعْطَى ➔ <span class="text-amber-300 font-bold">إِعْطَاءً</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center py-4">
+                <button onclick="switchTab('game')" class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold text-lg px-8 py-3 rounded-2xl shadow-xl transition-all">
+                    🚀 Lanjut ke Game Kuis Bab Masdar (30 Soal) & Roda Acak
+                </button>
+            </div>
+        </div>
+
+        <!-- TAB 2: GAME KUIS & RODA ACAK -->
+        <div id="tab-game" class="hidden space-y-6">
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Roda Putar -->
+                <div class="lg:col-span-5 bg-slate-900/90 border border-cyan-500/40 rounded-3xl p-6 shadow-2xl backdrop-blur-md flex flex-col items-center">
+                    <div class="w-full flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-bold text-cyan-400 font-arabic">🎡 عَجَلَةُ الأَسْمَاءِ</h3>
+                        <button onclick="openNameModal()" class="text-xs bg-slate-800 hover:bg-slate-700 text-cyan-300 font-bold px-3 py-1.5 rounded-lg border border-cyan-500/30 font-arabic">✏️ Edit Nama</button>
+                    </div>
+
+                    <div class="relative my-4">
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 z-20 w-0 h-0 border-l-[15px] border-l-transparent border-r-[15px] border-r-transparent border-t-[25px] border-t-rose-500 drop-shadow-md"></div>
+                        <canvas id="wheelCanvas" width="320" height="320" class="max-w-full"></canvas>
+                        <button id="spinBtn" onclick="spinWheel()" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-full border-4 border-slate-900 shadow-2xl flex items-center justify-center text-sm font-arabic z-10">أَدِرْ</button>
+                    </div>
+
+                    <div class="bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs p-3 rounded-xl w-full text-center font-arabic">
+                        👈 Putar roda untuk memilih siswa yang menjawab!
+                    </div>
+                </div>
+
+                <!-- Area Kuis -->
+                <div class="lg:col-span-7 bg-slate-900/90 border border-cyan-500/40 rounded-3xl p-6 shadow-2xl backdrop-blur-md flex flex-col justify-between min-h-[500px]">
+                    <div>
+                        <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-4">
+                            <span class="bg-cyan-500/20 text-cyan-300 font-bold px-3 py-1 rounded-full text-xs font-arabic border border-cyan-500/30">
+                                السُّؤَالُ <span id="current-q-num">1</span> مِنْ <span id="total-q-num">30</span>
+                            </span>
+                            <div class="text-sm font-bold text-slate-300">Skor: <span id="score-val" class="text-emerald-400 text-base font-extrabold">0</span></div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-1.5 mb-6 justify-center" id="q-dots"></div>
+
+                        <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-6 mb-6 text-center shadow-inner">
+                            <h3 id="question-text" class="text-2xl font-bold font-arabic text-cyan-200">Loading...</h3>
+                        </div>
+
+                        <div id="options-container" class="space-y-3 font-arabic text-lg"></div>
+
+                        <div id="explanation-box" class="hidden mt-4 p-4 rounded-xl text-sm border font-arabic"></div>
+                    </div>
+
+                    <div class="flex items-center justify-between border-t border-slate-800 pt-4 mt-6">
+                        <button id="prev-btn" onclick="prevQuestion()" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold rounded-xl disabled:opacity-40">السُّؤَالُ السَّابِقُ ⬅️</button>
+                        <button id="next-btn" onclick="nextQuestion()" class="px-5 py-2 bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold rounded-xl shadow-lg">➡️ السُّؤَالُ التَّالِي</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Pemenang Roda -->
+    <div id="winnerModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-slate-900 rounded-3xl p-6 max-w-sm w-full text-center shadow-2xl border-2 border-amber-400">
+            <div class="w-16 h-16 bg-amber-400/20 text-amber-400 rounded-full flex items-center justify-center mx-auto mb-3 text-3xl border border-amber-400/40">🏆</div>
+            <p class="text-xs font-bold text-amber-400 font-arabic">الطَّالِبُ المُمَيَّزُ</p>
+            <h3 id="winnerName" class="text-3xl font-black text-white mb-2 font-arabic">--</h3>
+            <p class="text-slate-400 text-sm mb-6 font-arabic">تَفَضَّلْ بِالإِجَابَةِ عَنِ السُّؤَالِ! 🎉</p>
+            <div class="flex flex-col gap-2">
+                <button onclick="closeWinnerModal()" class="w-full bg-cyan-600 hover:bg-cyan-500 text-white font-bold py-2.5 rounded-xl text-sm font-arabic">مُتَابَعَةٌ (Lanjutkan)</button>
+                <button onclick="removeSelectedStudent()" class="w-full bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 font-bold py-2 rounded-xl text-xs font-arabic border border-rose-500/40">🗑️ حَذْفُ الاسْمِ (Hapus Nama)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Edit Nama Siswa -->
+    <div id="nameModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-slate-900 rounded-3xl p-6 max-w-md w-full shadow-2xl border border-cyan-500/40 font-arabic">
+            <h3 class="text-xl font-bold text-cyan-300 mb-2">تَعْدِيلُ أَسْمَاءِ الطُّلَّابِ</h3>
+            <p class="text-xs text-slate-400 mb-3 font-sans">Tulis satu nama per baris:</p>
+            <textarea id="namesInput" rows="6" class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-white text-sm mb-4 font-sans focus:outline-none focus:border-cyan-500"></textarea>
+            <div class="flex justify-end gap-2">
+                <button onclick="closeNameModal()" class="px-4 py-2 bg-slate-800 text-slate-400 text-xs font-bold rounded-xl">إِلْغَاءٌ</button>
+                <button onclick="saveNames()" class="px-5 py-2 bg-cyan-600 text-white text-xs font-bold rounded-xl">حَفِظَ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
